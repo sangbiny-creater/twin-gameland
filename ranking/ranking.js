@@ -10,7 +10,7 @@
 //    모은 별 = 모든 판(쉬움·어려움)에서 판마다 가장 많이 받은 별을 모두 더한 것(사천성·메모리·두더지·버거·선물가게). 서버 기록 이름은 모두 score/stars
 //    주간 = 이번 주 일요일~토요일(records.day 7일), 전체 = 그 게임 기록 전부. 지금은 화면에서 계산 (사람이 많아지면 서버에서 미리 계산하기)
 const $ = (id) => document.getElementById(id);
-const V = '?v=202611271615';
+const V = '?v=202611292009';
 if (!window.Hub || !Hub.active()) location.replace('../index.html');
 const { blip } = window.UI;
 const EN = window.I18N && I18N.lang === 'en';

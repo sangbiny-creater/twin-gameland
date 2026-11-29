@@ -50,7 +50,7 @@ const mmss = (t) => { t = Math.max(0, Math.ceil(t)); return `${String(Math.floor
 function shuffleArr(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
 // ---------- sprites ----------
-const ASSET_V = '202611271619';
+const ASSET_V = '202611292009';
 const SP = { img: new Image(), f: null, ready: false };
 const EXTRA_V = '20261027a';
 SP.ex = { img: new Image(), f: null, ready: false };
