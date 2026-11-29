@@ -10,3 +10,4 @@ android/keystore.properties
 *.keystore
 *.apk
 *.aab
+store/screens/
