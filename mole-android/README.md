@@ -53,6 +53,8 @@ python3 tools/make_icons.py        # 아이콘·시작 화면 그림을 바꿨�
    광고 포함 '예', 데이터 보안(이름·게임 기록·이메일 수집, 광고 ID 사용), 콘텐츠 등급 설문, 대상 연령(어린이 대상이면 광고 설정이 달라짐 — 정해서 알려 주기),
    계정 삭제 주소 `https://brown-crab.com/delete.html`
 
+- 구글 로그인 화면 브랜딩(앱 이름 '두더지 게임'·로고 `store/oauth_logo_120.png`·홈페이지 brown-crab.com·처리방침): 2026-11-29 인증·게시 완료 (Google Cloud → Google 인증 플랫폼 → 브랜딩). brown-crab.com 은 browncrab0213 서치 콘솔에 등록됨
+
 ## 플레이 스토어 그림 (`store/`)
 - `play_icon_512.png` (앱 아이콘 512) · `feature_1024x500.png` (그래픽 이미지) — `tools/icon_from_gpt.py` 로 GPT 그림에서 만듦
 
